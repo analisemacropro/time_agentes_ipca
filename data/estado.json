@@ -4,20 +4,20 @@
       "ultima_data_observada": "2026-10-01",
       "ultimo_valor_observado": 0.14,
       "visto_pela_primeira_vez_em": "2026-11-13",
-      "conferido_em": "2026-12-09"
+      "conferido_em": "2026-12-10"
     }
   },
   "rodadas": {
     "ultima": {
-      "em": "2026-12-09",
-      "acao": "nada_a_fazer",
-      "detalhe": "Nada a fazer: faltam 2 dias para a divulgação de novembro de 2026 e a série segue em 2026-10-01."
+      "em": "2026-12-10",
+      "acao": "hora_de_prever",
+      "detalhe": "Hora de prever: o IPCA de novembro de 2026 será divulgado em 2026-12-11 (amanhã) e ainda não há previsão registrada para esse mês."
     },
     "ultima_nada_a_fazer": {
       "em": "2026-12-09",
       "detalhe": "Nada a fazer: faltam 2 dias para a divulgação de novembro de 2026 e a série segue em 2026-10-01."
     },
-    "carimbo_utc": "2026-12-09T09:02:45+00:00",
+    "carimbo_utc": "2026-12-10T09:02:37+00:00",
     "ultima_nao_deu_para_verificar": {
       "em": "2026-11-16",
       "detalhe": "Não deu para verificar: calendário de divulgações: Não foi possível falar com a API do calendário do IBGE: <urlopen error timed out>. Nenhuma conclusão foi tirada — isto NÃO significa 'sem novidade'."
@@ -27,8 +27,8 @@
       "detalhe": "Dado novo: a fonte já publica 2026-10-01 e o último ponto guardado é 2026-09-01 — há valor real para comparar com o previsto. ATENÇÃO, não deu para verificar: calendário de divulgações: Não foi possív"
     },
     "ultima_hora_de_prever": {
-      "em": "2026-10-09",
-      "detalhe": "Hora de prever: o IPCA de setembro de 2026 será divulgado em 2026-10-09 (hoje) e ainda não há previsão registrada para esse mês."
+      "em": "2026-12-10",
+      "detalhe": "Hora de prever: o IPCA de novembro de 2026 será divulgado em 2026-12-11 (amanhã) e ainda não há previsão registrada para esse mês."
     }
   }
 }
