@@ -9,7 +9,7 @@
   },
   "rodadas": {
     "ultima": {
-      "em": "2026-12-13",
+      "em": "2026-12-14",
       "acao": "nao_deu_para_verificar",
       "detalhe": "Não deu para verificar: série do IPCA: Não foi possível falar com o SGS (série 433): HTTP Error 503: Service Unavailable. Nenhuma conclusão foi tirada — isto NÃO significa 'sem novidade'."
     },
@@ -17,9 +17,9 @@
       "em": "2026-12-09",
       "detalhe": "Nada a fazer: faltam 2 dias para a divulgação de novembro de 2026 e a série segue em 2026-10-01."
     },
-    "carimbo_utc": "2026-12-13T09:02:05+00:00",
+    "carimbo_utc": "2026-12-14T09:03:45+00:00",
     "ultima_nao_deu_para_verificar": {
-      "em": "2026-12-13",
+      "em": "2026-12-14",
       "detalhe": "Não deu para verificar: série do IPCA: Não foi possível falar com o SGS (série 433): HTTP Error 503: Service Unavailable. Nenhuma conclusão foi tirada — isto NÃO significa 'sem novidade'."
     },
     "ultima_dado_novo_chegou": {
